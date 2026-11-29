@@ -1,0 +1,10 @@
+# game data, dumps, extracted/converted output — never committed
+/data/
+# third-party binaries (ps2vmc-tool.exe, chdman)
+/external/
+*.exe
+# regenerable outputs too big for git (get_commu_graph, convert_script_sup, commu index.html)
+/docs/commu-graph.json
+/viewers/commu/index.html
+/docs/sup-records.csv.gz
+/notes/
